@@ -1,28 +1,31 @@
-1. Purpose and Scope
+# Terms of Service
 
-This application (the "App") is developed solely for the personal, non-commercial use of its owner. Its purpose is to retrieve and process the owner's own data from the Oura API for private analysis, visualization, and integration into personal, local systems.
-2. Access and Users
+**Last updated:** December 28, 2026
 
-    The App is not available to the general public.
+## 1. Purpose and Scope
 
-    No third parties are permitted to register, log in, or use the App.
+This application (the "App") is developed solely for the personal, non-commercial use of its owner. Its purpose is to retrieve and process the owner's own data from the API for private analysis, visualization, and integration into personal, local systems.
 
-    Only the owner's personal Oura account is connected to the App via OAuth tokens.
+## 2. Access and Users
 
-3. Data and Privacy
+* The App is not available to the general public.
+* No third parties are permitted to register, log in, or use the App.
+* Only the owner's personal account is connected to the App via OAuth tokens.
 
-    All data retrieved from the Oura API is stored and processed locally and privately by the owner.
+## 3. Data and Privacy
 
-    No data is shared with, sold to, or transferred to any third parties.
+* All data retrieved from the API is stored and processed locally and privately by the owner.
+* No data is shared with, sold to, or transferred to any third parties.
+* Data is used exclusively for the owner's personal purposes and secured according to the owner's own practices.
 
-    Data is used exclusively for the owner's personal purposes and secured according to the owner's own practices.
+## 4. Disclaimer of Liability
 
-4. Disclaimer of Liability
+The App is provided "as is" without warranties of any kind. It is a private integration project and is not affiliated with, sponsored by, or endorsed by provider. The owner assumes full responsibility for all use of the App and associated API keys/tokens.
 
-The App is provided "as is" without warranties of any kind. It is a private integration project and is not affiliated with, sponsored by, or endorsed by Oura Health Oy. The owner assumes full responsibility for all use of the App and associated API keys/tokens.
-5. Compliance with Oura's Terms
+## 5. Compliance with Oura's Terms
 
-Use of the App complies with Oura's applicable developer terms and API policies. Token access may be revoked at any time via Oura account settings.
-6. Changes
+Use of the App complies with Oura's applicable developer terms and API policies. Token access may be revoked at any time via account settings.
+
+## 6. Changes
 
 The owner may update or discontinue the App and these terms at any time without notice.
